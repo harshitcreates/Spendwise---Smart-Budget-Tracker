@@ -1,0 +1,17 @@
+node_modules/
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# macOS
+.DS_Store
+
+# npm
+npm-debug.*
+*.local
+
+# Expo
+*.orig.*
+ios/
+android/
